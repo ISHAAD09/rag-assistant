@@ -12,6 +12,7 @@ class Settings(BaseSettings):
 
     groq_api_key: SecretStr
     groq_model: str = "openai/gpt-oss-120b"
+    embedding_model: str = "BAAI/bge-small-en-v1.5"
     chroma_dir: Path = Path("data/chroma")
     sqlite_path: Path = Path("data/memory.sqlite")
 
