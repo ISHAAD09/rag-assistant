@@ -4,3 +4,4 @@ pytest
 langchain-text-splitters
 chromadb
 sentence-transformers
+rank-bm25
