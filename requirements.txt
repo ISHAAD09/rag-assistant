@@ -1,3 +1,4 @@
 groq
 pydantic-settings
 pytest
+langchain-text-splitters
