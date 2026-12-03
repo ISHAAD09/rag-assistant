@@ -9,3 +9,4 @@ yfinance
 tavily-python
 langgraph
 langchain-groq
+langgraph-checkpoint-sqlite
