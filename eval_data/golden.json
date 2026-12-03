@@ -1,0 +1,158 @@
+[
+  {
+    "question": "Which modern chatbots are based on large language models?",
+    "ground_truth": "ChatGPT, Claude, Vibe, Gemini, Grok, Qwen, and DeepSeek.",
+    "source_file": "large_language_model.txt",
+    "evidence": "They are the basis for many modern chatbots, such as ChatGPT, Claude, Vibe, Gemini, Grok, Qwen and DeepSeek."
+  },
+  {
+    "question": "What neural network architecture are large language models typically based on?",
+    "ground_truth": "The transformer neural network architecture.",
+    "source_file": "large_language_model.txt",
+    "evidence": "LLMs are typically based on the transformer neural network architecture."
+  },
+  {
+    "question": "Which open-weight models from Mistral AI are noted for having a permissive Apache License?",
+    "ground_truth": "Mistral 7B and Mixtral 8x7B.",
+    "source_file": "large_language_model.txt",
+    "evidence": "Mistral AI's open-weight models Mistral 7B and Mixtral 8x7B have a more permissive Apache License."
+  },
+  {
+    "question": "What does the patch version number \"1017\" indicate in the model name?",
+    "ground_truth": "It indicates the model was released on 2026-10-17.",
+    "source_file": "large_language_model.txt",
+    "evidence": "lash-1017, \"DeepSeek\" is the model family name, \"Flash\" is the relative size, \"V4\" is the major version number, \".1\" is the minor version number, and \"1017\" is a patch version number meaning \"released on 2026-10-17\"."
+  },
+  {
+    "question": "According to the Chinchilla scaling law, how many FLOPs are required per parameter to train on one token?",
+    "ground_truth": "It costs 6 FLOPs per parameter per token.",
+    "source_file": "large_language_model.txt",
+    "evidence": "C0=6, meaning that it costs 6 FLOPs per parameter to train on one token."
+  },
+  {
+    "question": "What percentage of surveyed U.S. adults with ongoing mental health conditions reported using large language models for therapy or emotional support?",
+    "ground_truth": "48.7% of the respondents reported turning to LLMs for therapy or emotional support.",
+    "source_file": "large_language_model.txt",
+    "evidence": "In early 2025, a survey by Sentio University found that nearly half (48.7%) of 499 U.S. adults with ongoing mental health conditions who had used LLMs reported turning to them for therapy or emotional support, including help with anxiety, depression, loneliness, and similar concerns."
+  },
+  {
+    "question": "What potential effect on cognition have researchers warned about with frequent use of large language models?",
+    "ground_truth": "Researchers have warned that frequent use could weaken critical thinking.",
+    "source_file": "large_language_model.txt",
+    "evidence": "Researchers have raised concerns that frequent use of large language models could weaken critical thinking."
+  },
+  {
+    "question": "Is there a universally accepted method for determining whether an LLM possesses sentience?",
+    "ground_truth": "No, there is currently no generally accepted way to determine if an LLM may be sentient.",
+    "source_file": "large_language_model.txt",
+    "evidence": "There is currently no generally accepted way to determine if an LLM may be sentient (having subjective experience), which relates to the difficulty of objectively measuring a subjective experience (the hard problem of consciousness articulated by David Chalmers)."
+  },
+  {
+    "question": "In what year and context was the term retrieval-augmented generation (RAG) first introduced?",
+    "ground_truth": "The term was introduced in a 2020 paper describing the combination of a parametric language model with a non‑parametric external memory accessed at inference time.",
+    "source_file": "retrieval-augmented_generation.txt",
+    "evidence": "The term retrieval-augmented generation (RAG) was introduced in a 2020 paper that described combining a parametric language model with a non-parametric external memory accessed through retrieval at inference time."
+  },
+  {
+    "question": "How does Retrieval‑augmented generation help mitigate AI hallucinations?",
+    "ground_truth": "RAG reduces AI hallucinations by retrieving relevant documents that keep the model’s responses fact‑based.",
+    "source_file": "retrieval-augmented_generation.txt",
+    "evidence": "This method helps reduce AI hallucinations, which have caused chatbots to describe policies that don't exist, or recommend nonexistent legal cases to lawyers that are looking for citations to support their arguments."
+  },
+  {
+    "question": "What effect does RAG have on the need to retrain large language models with new data?",
+    "ground_truth": "RAG lessens the necessity of retraining LLMs because new information can be added to the external knowledge base, saving computational and financial resources.",
+    "source_file": "retrieval-augmented_generation.txt",
+    "evidence": "RAG also reduces the need to retrain LLMs with new data, saving on computational and financial costs."
+  },
+  {
+    "question": "Which database supports retrieval-augmented generation through AI Vector Search?",
+    "ground_truth": "Oracle AI Database supports it.",
+    "source_file": "retrieval-augmented_generation.txt",
+    "evidence": "Oracle AI Database supports retrieval-augmented generation through AI Vector Search, which enables vector embeddings to be stored and queried alongside other data within the database."
+  },
+  {
+    "question": "How much smaller can a language model be made while still achieving comparable perplexity when redesigned with the retriever in mind?",
+    "ground_truth": "It can be 25 times smaller and still achieve comparable perplexity.",
+    "source_file": "retrieval-augmented_generation.txt",
+    "evidence": "By redesigning the language model with the retriever in mind, a 25-time smaller network can get comparable perplexity as its much larger counterparts."
+  },
+  {
+    "question": "What method can mitigate missing key facts in vector database searches?",
+    "ground_truth": "Combine a traditional full‑text search with the vector‑search results and feed the hybrid text to the language model.",
+    "source_file": "retrieval-augmented_generation.txt",
+    "evidence": "One way to mitigate this is to do a traditional text search (aka full text search), combine those results to the text chunks linked to the retrieved vectors from the vector search, and feed the combined hybrid text (using effective scoring or reranking scoring) into the language model for generation."
+  },
+  {
+    "question": "What mechanism enables transformers to parallelize computations across sequence positions during training?",
+    "ground_truth": "Transformers use self-attention, which allows parallel processing of tokens rather than processing them one at a time.",
+    "source_file": "transformer.txt",
+    "evidence": "Because transformers do not process tokens one at a time, their computations can be parallelized across sequence positions during training more readily than those of recurrent neural networks like long short-term memory (LSTM)."
+  },
+  {
+    "question": "Which 2017 paper introduced the original transformer architecture?",
+    "ground_truth": "The original transformer architecture was introduced in the 2017 paper \"Attention Is All You Need\" by researchers at Google.",
+    "source_file": "transformer.txt",
+    "evidence": "The original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google."
+  },
+  {
+    "question": "What problem do LSTM's gating mechanisms address in recurrent neural networks?",
+    "ground_truth": "LSTM's gating mechanisms mitigate the vanishing-gradient problem, enabling better learning of long sequences.",
+    "source_file": "transformer.txt",
+    "evidence": "A key breakthrough was LSTM (originally described in a 1995 technical report and formally published in 1997), an RNN that introduced gating mechanisms to mitigate the vanishing gradient problem, allowing efficient learning of long-sequence modelling."
+  },
+  {
+    "question": "How is an individual attention weight a_{ij} computed between tokens i and j?",
+    "ground_truth": "It is the dot product between the query vector qi and the key vector kj.",
+    "source_file": "transformer.txt",
+    "evidence": "Attention weights are calculated using the query and key vectors: the attention weight aij from token i to token j is the dot product between qi and kj."
+  },
+  {
+    "question": "What three equalities must hold for the dimensions in the attention mechanism?",
+    "ground_truth": "The sequence length for keys must equal that for values, the query dimension must equal the key dimension, and the value dimension must equal the head dimension.",
+    "source_file": "transformer.txt",
+    "evidence": "The attention mechanism requires the following three equalities to hold:ℓseq, key=ℓseq, value,dquery=dkey,dvalue=dheadbut is otherwise unconstrained."
+  },
+  {
+    "question": "What are the embedding, head count, and head dimension sizes in the smallest GPT-2 model?",
+    "ground_truth": "The model has d_emb = 768, n_head = 12, and d_head = 64.",
+    "source_file": "transformer.txt",
+    "evidence": "As an example, in the smallest GPT-2 model, there are only self-attention mechanisms. It has the following dimensions:demb=768,nhead=12,dhead=64"
+  },
+  {
+    "question": "What attention pattern does BigBird use and how does its computational scaling behave with sequence length?",
+    "ground_truth": "BigBird combines local-window, random, and global attention links, and with fixed block sizes it scales linearly with sequence length.",
+    "source_file": "transformer.txt",
+    "evidence": "BigBird combines local-window, random, and global attention links; with fixed block sizes, this pattern can scale linearly with sequence length."
+  },
+  {
+    "question": "Which components make up the LLaVA model and how are they connected?",
+    "ground_truth": "LLaVA consists of a Vicuna-13B language model and a ViT-L/14 vision model, connected by a learned projection layer.",
+    "source_file": "transformer.txt",
+    "evidence": "LLaVA was a vision-language model composed of a language model (Vicuna-13B) and a vision model (ViT-L/14), connected by a learned projection layer."
+  },
+  {
+    "question": "What Elo rating did a transformer-based chess policy achieve in Lichess blitz games against human players, and did it use explicit search?",
+    "ground_truth": "It achieved an Elo rating of 2,895 without using explicit search.",
+    "source_file": "transformer.txt",
+    "evidence": "A transformer-based chess policy achieved an Elo rating of 2,895 in Lichess blitz games against human players without explicit search."
+  },
+  {
+    "question": "What type of algorithms do vector databases typically implement to enable semantic similarity search?",
+    "ground_truth": "They typically implement approximate nearest neighbor algorithms.",
+    "source_file": "vector_database.txt",
+    "evidence": "Vector databases typically implement approximate nearest neighbor algorithms so users can search for records semantically similar to a given input, unlike traditional databases which primarily look up records by exact match."
+  },
+  {
+    "question": "Which technique has been among the best performers in recent benchmarks for similarity search on high-dimensional vectors?",
+    "ground_truth": "HNSW-based implementations have been among the best performers.",
+    "source_file": "vector_database.txt",
+    "evidence": "In recent benchmarks, HNSW-based implementations have been among the best performers."
+  },
+  {
+    "question": "In retrieval-augmented generation, what is done with the most relevant documents after they are retrieved from the vector database?",
+    "ground_truth": "They are added into the large language model's context window, after which the model generates a response.",
+    "source_file": "vector_database.txt",
+    "evidence": "These are then automatically added into the context window of the large language model, and the large language model proceeds to create a response to the prompt given this context."
+  }
+]
