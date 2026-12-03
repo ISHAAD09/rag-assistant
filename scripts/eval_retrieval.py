@@ -6,6 +6,7 @@ from rag_assistant.ingestion.chunking import chunk_directory
 from rag_assistant.retrieval.dense import DenseRetriever
 from rag_assistant.retrieval.embeddings import SentenceTransformerEmbedder
 from rag_assistant.retrieval.hybrid import HybridRetriever
+from rag_assistant.retrieval.reranker import CrossEncoderScorer, RerankingRetriever
 from rag_assistant.retrieval.sparse import BM25Retriever
 
 RAW_DIR = Path("data/raw")
@@ -47,11 +48,14 @@ def main() -> None:
     dense = DenseRetriever(settings.chroma_dir, SentenceTransformerEmbedder(settings.embedding_model))
     sparse = BM25Retriever(chunks)
     hybrid = HybridRetriever([dense, sparse])
+    scorer = CrossEncoderScorer(settings.reranker_model)
+    reranked = RerankingRetriever(hybrid, scorer, candidates=20)
 
     print(f"Questions: {len(items)} | Chunks: {len(chunks)}\n")
     evaluate("dense", dense, items)
     evaluate("bm25", sparse, items)
     evaluate("hybrid", hybrid, items)
+    evaluate("rerank", reranked, items)
 
 
 if __name__ == "__main__":
