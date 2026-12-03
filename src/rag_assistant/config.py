@@ -17,6 +17,7 @@ class Settings(BaseSettings):
     reranker_model: str = "cross-encoder/ms-marco-MiniLM-L-6-v2"
     chroma_dir: Path = Path("data/chroma")
     sqlite_path: Path = Path("data/memory.sqlite")
+    raw_dir: Path = Path("data/raw")
 
 
 @lru_cache

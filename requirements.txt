@@ -7,3 +7,5 @@ sentence-transformers
 rank-bm25
 yfinance
 tavily-python
+langgraph
+langchain-groq
