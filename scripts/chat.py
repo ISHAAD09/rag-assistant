@@ -8,6 +8,7 @@ from rag_assistant.agent.tools import build_tools
 from rag_assistant.config import get_settings
 from rag_assistant.memory.sqlite import create_checkpointer
 from rag_assistant.retrieval.factory import build_retriever
+from rag_assistant.observability import enable_tracing
 
 
 def main() -> None:
@@ -16,6 +17,8 @@ def main() -> None:
     args = parser.parse_args()
 
     settings = get_settings()
+    if enable_tracing(settings):
+        print(f"LangSmith tracing on (project: {settings.langsmith_project})")
     llm = ChatGroq(
         model=settings.groq_model,
         api_key=settings.groq_api_key.get_secret_value(),

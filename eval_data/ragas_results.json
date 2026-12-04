@@ -1,0 +1,109 @@
+{
+  "dense": {
+    "0": {
+      "question": "Which modern chatbots are based on large language models?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    },
+    "1": {
+      "question": "What neural network architecture are large language models typically based on?",
+      "precision": 0.999999999975,
+      "recall": 1.0
+    },
+    "2": {
+      "question": "Which open-weight models from Mistral AI are noted for having a permissive Apache License?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    },
+    "3": {
+      "question": "What does the patch version number \"1017\" indicate in the model name?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    },
+    "4": {
+      "question": "According to the Chinchilla scaling law, how many FLOPs are required per parameter to train on one token?",
+      "precision": 0.49999999995,
+      "recall": 1.0
+    },
+    "5": {
+      "question": "What percentage of surveyed U.S. adults with ongoing mental health conditions reported using large language models for therapy or emotional support?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    },
+    "6": {
+      "question": "What potential effect on cognition have researchers warned about with frequent use of large language models?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    },
+    "7": {
+      "question": "Is there a universally accepted method for determining whether an LLM possesses sentience?",
+      "precision": 0.8666666666377778,
+      "recall": 1.0
+    },
+    "8": {
+      "question": "In what year and context was the term retrieval-augmented generation (RAG) first introduced?",
+      "precision": 0.4499999999775,
+      "recall": 1.0
+    },
+    "9": {
+      "question": "How does Retrieval\u2011augmented generation help mitigate AI hallucinations?",
+      "precision": 0.8041666666465626,
+      "recall": 1.0
+    },
+    "10": {
+      "question": "What effect does RAG have on the need to retrain large language models with new data?",
+      "precision": 0.99999999998,
+      "recall": 1.0
+    },
+    "11": {
+      "question": "Which database supports retrieval-augmented generation through AI Vector Search?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    },
+    "12": {
+      "question": "How much smaller can a language model be made while still achieving comparable perplexity when redesigned with the retriever in mind?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    },
+    "13": {
+      "question": "What method can mitigate missing key facts in vector database searches?",
+      "precision": 0.7499999999625,
+      "recall": 1.0
+    },
+    "14": {
+      "question": "What mechanism enables transformers to parallelize computations across sequence positions during training?",
+      "precision": 0.47777777776185176,
+      "recall": 1.0
+    },
+    "15": {
+      "question": "Which 2017 paper introduced the original transformer architecture?",
+      "precision": 0.99999999995,
+      "recall": 1.0
+    },
+    "16": {
+      "question": "What problem do LSTM's gating mechanisms address in recurrent neural networks?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    },
+    "17": {
+      "question": "How is an individual attention weight a_{ij} computed between tokens i and j?",
+      "precision": 0.7555555555303703,
+      "recall": 1.0
+    },
+    "18": {
+      "question": "What three equalities must hold for the dimensions in the attention mechanism?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    },
+    "19": {
+      "question": "What are the embedding, head count, and head dimension sizes in the smallest GPT-2 model?",
+      "precision": 0.99999999995,
+      "recall": 1.0
+    },
+    "20": {
+      "question": "What attention pattern does BigBird use and how does its computational scaling behave with sequence length?",
+      "precision": 0.9999999999,
+      "recall": 1.0
+    }
+  }
+}

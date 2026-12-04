@@ -12,6 +12,8 @@ class Settings(BaseSettings):
 
     groq_api_key: SecretStr
     tavily_api_key: SecretStr | None = None
+    langsmith_api_key: SecretStr | None = None
+    langsmith_project: str = "rag-assistant"
     groq_model: str = "openai/gpt-oss-120b"
     embedding_model: str = "BAAI/bge-small-en-v1.5"
     reranker_model: str = "cross-encoder/ms-marco-MiniLM-L-6-v2"
