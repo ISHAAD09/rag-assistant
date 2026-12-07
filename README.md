@@ -70,7 +70,7 @@ RAGAS (judge: GPT-OSS 120B on Groq, top-5 contexts):
 | hybrid | 0.907 | 1.000 |
 | hybrid+rerank | 0.945 | 1.000 |
 
-Latency (10 traced agent runs): TODO
+Latency (10 traced end-to-end agent runs, including retrieval, reranking, tool calls and two LLM calls): P50 2.48s, mean 2.91s, max 7.71s. Document questions take about 2.4 to 3.3s; the slowest run was a live stock-price lookup (7.71s).
 
 ## Known limitations
 

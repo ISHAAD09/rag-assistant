@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What is retrieval-augmented generation?",
+    "seconds": 2.9512408999726176,
+    "tools": [
+      "search_documents"
+    ],
+    "error": null
+  },
+  {
+    "question": "How does RAG reduce hallucinations?",
+    "seconds": 3.285537699935958,
+    "tools": [
+      "search_documents"
+    ],
+    "error": null
+  },
+  {
+    "question": "What neural network architecture are large language models based on?",
+    "seconds": 2.3513698000460863,
+    "tools": [
+      "search_documents"
+    ],
+    "error": null
+  },
+  {
+    "question": "What is a vector database used for?",
+    "seconds": 2.484562699915841,
+    "tools": [
+      "search_documents"
+    ],
+    "error": null
+  },
+  {
+    "question": "How does the transformer attention mechanism work?",
+    "seconds": 2.816877600038424,
+    "tools": [
+      "search_documents"
+    ],
+    "error": null
+  },
+  {
+    "question": "What is 15% of 2480?",
+    "seconds": 1.0646377000957727,
+    "tools": [
+      "calculate"
+    ],
+    "error": null
+  },
+  {
+    "question": "What is sqrt(144) + 2**8?",
+    "seconds": 2.061966300010681,
+    "tools": [
+      "calculate"
+    ],
+    "error": null
+  },
+  {
+    "question": "What is the current price of MSFT?",
+    "seconds": 7.712326099863276,
+    "tools": [
+      "get_stock_price"
+    ],
+    "error": null
+  },
+  {
+    "question": "Who was Ada Lovelace?",
+    "seconds": 3.6731310999020934,
+    "tools": [
+      "wikipedia_lookup"
+    ],
+    "error": null
+  },
+  {
+    "question": "Hi, who are you?",
+    "seconds": 0.7477236001286656,
+    "tools": [],
+    "error": null
+  }
+]
