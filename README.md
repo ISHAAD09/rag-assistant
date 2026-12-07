@@ -1,4 +1,6 @@
 # Multi-Source Agentic RAG Assistant
+![Chat](docs/chat.png)
+![LangSmith trace](docs/trace.png)
 
 An agentic chatbot built with LangGraph. The LLM (GPT-OSS 120B on Groq) decides on its own which tool to call: hybrid document retrieval, Wikipedia, web search, stock prices or a calculator. Conversations persist in SQLite.
 
