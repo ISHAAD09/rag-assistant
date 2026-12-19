@@ -1,6 +1,7 @@
 groq
 pydantic-settings
 pytest
+wikipedia-api
 langchain-text-splitters
 chromadb
 sentence-transformers
@@ -11,4 +12,5 @@ langgraph
 langchain-groq
 langgraph-checkpoint-sqlite
 ragas
+openai
 streamlit
