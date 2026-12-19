@@ -1,4 +1,5 @@
 # Multi-Source Agentic RAG Assistant
+![Tests](https://github.com/ISHAAD09/rag-assistant/actions/workflows/tests.yml/badge.svg)
 ![Chat](docs/chat.png)
 ![LangSmith trace](docs/trace.png)
 
