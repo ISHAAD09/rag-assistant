@@ -3,13 +3,13 @@
 ![Chat](docs/chat.png)
 ![LangSmith trace](docs/trace.png)
 
-An agentic chatbot built with LangGraph. The LLM (GPT-OSS 120B on Groq) decides on its own which tool to call: hybrid document retrieval, Wikipedia, web search, stock prices or a calculator. Conversations persist in SQLite.
+An agentic chatbot built with LangGraph. The LLM (GPT-OSS 120B on Groq) decides on its own which tool to call: hybrid document retrieval, Wikipedia, web search, stock prices or a calculator. Users can upload their own PDFs and ask questions about them, with the supporting passages shown under each answer. Conversations persist in SQLite.
 
 ## Architecture
 
 ```
 User -> Streamlit UI -> LangGraph agent (GPT-OSS 120B via Groq)
-                          |-- search_documents -> ChromaDB dense + BM25 -> RRF fusion -> cross-encoder rerank
+                          |-- search_documents -> (Wikipedia corpus + uploaded PDFs) -> ChromaDB dense + BM25 -> RRF fusion -> cross-encoder rerankcross-encoder rerank
                           |-- wikipedia_lookup
                           |-- current_events_search (Tavily)
                           |-- get_stock_price (yfinance)
@@ -43,6 +43,12 @@ streamlit run app/streamlit_app.py
 ```
 
 On Windows PowerShell, prefix commands with `$env:PYTHONPATH="src";`.
+
+## Uploading your own documents
+
+In the Streamlit sidebar, use **Upload a PDF**. The text is extracted, chunked and indexed in a separate collection (`data/uploads`), so the evaluation corpus is never modified. The document is searchable immediately and persists across restarts. Answers show the source passages in an expandable box.
+
+Limits: PDFs with extractable text only (no scanned images), 10 MB maximum, and a file name that already exists is rejected.
 
 ## Tests
 
@@ -80,3 +86,5 @@ Latency (10 traced end-to-end agent runs, including retrieval, reranking, tool c
 - The corpus is four Wikipedia articles, so the evaluation set is small and differences of one question are within noise.
 - Reranking changed per-question precision for 12 of 26 questions (7 better, 5 worse), so its average gain is not statistically meaningful at this size.
 - GPT-OSS can confuse a tool named `web_search` with its built-in browsing tool, so the tool is named `current_events_search`.
+- Uploaded documents live in one shared store, so this is a single-user app; there is no per-user separation.
+- Evaluation numbers cover the Wikipedia corpus only; uploaded documents are not part of the golden set.
