@@ -27,6 +27,16 @@ def new_conversation() -> None:
     st.session_state.history = []
 
 
+def render_extras(tools: list[str], sources: list[dict]) -> None:
+    if tools:
+        st.caption("Tools used: " + ", ".join(tools))
+    if sources:
+        with st.expander(f"Sources ({len(sources)})"):
+            for number, source in enumerate(sources, start=1):
+                st.markdown(f"**[{number}] {source['file']}**")
+                st.markdown(show(source["text"]))
+
+
 agent = load_agent()
 
 if "thread_id" not in st.session_state:
@@ -52,8 +62,7 @@ st.title("Agentic RAG Assistant")
 for item in st.session_state.history:
     with st.chat_message(item["role"]):
         st.markdown(show(item["content"]))
-        if item.get("tools"):
-            st.caption("Tools used: " + ", ".join(item["tools"]))
+        render_extras(item.get("tools", []), item.get("sources", []))
 
 question = st.chat_input("Ask about RAG, LLMs, stocks, math, or anything else")
 if question:
@@ -66,12 +75,12 @@ if question:
             try:
                 reply = ask(agent, question, st.session_state.thread_id)
                 content, tools = reply.answer, reply.tools
+                sources = [{"file": s.file, "text": s.text} for s in reply.sources]
             except Exception as exc:
-                content, tools = f"Something went wrong: {str(exc)[:300]}", []
+                content, tools, sources = f"Something went wrong: {str(exc)[:300]}", [], []
         st.markdown(show(content))
-        if tools:
-            st.caption("Tools used: " + ", ".join(tools))
+        render_extras(tools, sources)
 
     st.session_state.history.append(
-        {"role": "assistant", "content": content, "tools": tools}
+        {"role": "assistant", "content": content, "tools": tools, "sources": sources}
     )
