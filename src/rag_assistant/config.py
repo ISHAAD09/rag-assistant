@@ -20,6 +20,7 @@ class Settings(BaseSettings):
     chroma_dir: Path = Path("data/chroma")
     sqlite_path: Path = Path("data/memory.sqlite")
     raw_dir: Path = Path("data/raw")
+    uploads_dir: Path = Path("data/uploads")
 
 
 @lru_cache

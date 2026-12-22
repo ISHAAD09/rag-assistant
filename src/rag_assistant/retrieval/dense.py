@@ -48,7 +48,7 @@ class DenseRetriever:
             return []
         result = self._collection.query(
             query_embeddings=[self._embedder.embed_query(query)],
-            n_results=k,
+            n_results=min(k, self.count()),
         )
         return [
             RetrievedChunk(id=id_, text=text, source=meta["source"], score=1.0 - dist)

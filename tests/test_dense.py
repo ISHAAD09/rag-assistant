@@ -61,3 +61,6 @@ def test_index_persists_across_instances(tmp_path):
 def test_reset_clears_index(retriever):
     retriever.reset()
     assert retriever.count() == 0
+
+def test_k_larger_than_index_returns_everything(retriever):
+    assert len(retriever.retrieve("apple", k=50)) == 3

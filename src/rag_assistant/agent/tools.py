@@ -12,7 +12,7 @@ DOC_RESULTS = 4
 def build_tools(retriever: Retriever) -> list:
     @tool("search_documents")
     def search_documents(query: str) -> str:
-        """Search the knowledge base about RAG, large language models, transformers and vector databases. Returns relevant passages with their source files."""
+        """Search the knowledge base: articles on RAG, large language models, transformers and vector databases, plus any PDF documents the user has uploaded. Returns relevant passages with their source files."""
         chunks = retriever.retrieve(query, k=DOC_RESULTS)
         if not chunks:
             return "No relevant passages found."
